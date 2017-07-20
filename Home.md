@@ -6,9 +6,9 @@
 
 ## Structure
 - As of right now (subject to change), categorically segment the shared knowledge:
--- Startup Hero Cookbook
--- Enterprise Hero Cookbook
--- Operator Best Practices
+    - Startup Hero Cookbook
+    - Enterprise Hero Cookbook
+    - Operator Best Practices
 
 
  
