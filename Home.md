@@ -1,16 +1,20 @@
 # Welcome to the Smooth Operator Cookbook (SOC).
 ## Thanks for checking this out.  All content is _subject to change_ and falls under the Creative Commons Public Domain.
+## Definitions
+- "Cookbook" in this context means suggested solutions based on accumulated real-world experience of the author(s).  We don't pretend this is your best option, but simply approaches that we have found valuable (and confirmed to work).
+- "Startup" is used generically to be representative of small team operational concerns.
+- "Enterprise"is used generically to be representative of large team operational concerns.
 
 ## Proper Mission Statement
 - **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics that I think other peers of varying skill-sets would find valuable.
 - **Feedback:** Collaborative interaction is welcome, I see this as a living document.
 
 ## Structure
-- Categorically segment the shared knowledge:
+- Segment the shared knowledge:
     - Startup Hero Cookbook
     - Enterprise Hero Cookbook
     - Operator Best Practices
-- 
+- Theme shared operations functionality goals 
 
 
  
