@@ -4,6 +4,7 @@
 - "Cookbook" in this context means suggested solutions based on accumulated real-world experience of the author(s).  We don't pretend this is your best option, but simply approaches that we have found valuable (and confirmed to work).
 - "Startup" is used generically to be representative of small team operational concerns.
 - "Enterprise"is used generically to be representative of large team operational concerns.
+- "Smooth" in this context implies the following inherent attributes: "expedient", "functional", "reliable", "reproducible".
 
 ## Proper Mission Statement
 - **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics that the author(s) think(s) other peers of varying skill-sets would find valuable.
