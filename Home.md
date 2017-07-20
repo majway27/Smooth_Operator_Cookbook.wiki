@@ -6,8 +6,8 @@
 - "Enterprise"is used generically to be representative of large team operational concerns.
 
 ## Proper Mission Statement
-- **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics that I think other peers of varying skill-sets would find valuable.
-- **Feedback:** Collaborative interaction is welcome, I see this as a living document.
+- **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics that the author(s) think(s) other peers of varying skill-sets would find valuable.
+- **Feedback:** Collaborative interaction is welcome, the author(s) see this as a living document.
 
 ## Structure
 - Segment the shared knowledge:
