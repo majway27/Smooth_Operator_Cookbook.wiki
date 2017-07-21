@@ -12,7 +12,7 @@
 - **Feedback:** Collaborative interaction is welcome, the author(s) see this as a living document.
 
 ## Structure
-- Segment the shared knowledge:
+- Segment by need:
     - Startup Hero Cookbook
     - Enterprise Hero Cookbook
     - Operator Best Practices
