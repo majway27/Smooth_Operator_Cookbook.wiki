@@ -16,9 +16,13 @@
     - Startup Hero Cookbook
     - Enterprise Hero Cookbook
     - Operator Best Practices
-- Theme shared operations functionality goals 
-
-
- 
-
-
+- Shared functionality themes
+    - Release and Solution Planning
+    - Runtime Platforms
+    - Automated Testing
+    - CI
+    - Performance
+    - Monitoring
+    - Documentation
+    - Care and Feeding
+    - Wetware
