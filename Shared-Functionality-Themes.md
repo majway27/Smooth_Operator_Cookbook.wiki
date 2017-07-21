@@ -7,10 +7,19 @@
     - Functional and Technical spec.  
     - Solution/Software Lifecycle and roadmap.
 ## Runtime Platforms
+    - Cloud Infrastructure Providers (AWS, etc)
+    - Containers
+    - General Linux Sysadmin
 ## Automated Testing
+
 ## CI
+
 ## Performance
+
 ## Monitoring
+
 ## Documentation
+
 ## Care and Feeding
+
 ## Wetware
