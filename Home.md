@@ -16,7 +16,7 @@
     - Startup Hero Cookbook
     - Enterprise Hero Cookbook
     - Operator Best Practices
-- Shared functionality themes
+- Functionality themes
     - Release and Solution Planning
     - Runtime Platforms
     - Automated Testing
