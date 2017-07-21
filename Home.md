@@ -17,7 +17,7 @@
     - Enterprise Hero Cookbook
     - Operator Best Practices
 - Functionality themes
-    - [Release and Solution Planning]|[Functionality-Themes#release-and-solution-planning]
+    - [[Release and Solution Planning]|[Functionality-Themes#release-and-solution-planning]]
     - Runtime Platforms
     - Automated Testing
     - CI
