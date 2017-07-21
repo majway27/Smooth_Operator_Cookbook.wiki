@@ -13,9 +13,9 @@
 
 ## Structure
 - Segment by need:
-    - Startup Hero Cookbook
-    - Enterprise Hero Cookbook
-    - Operator Best Practices
+    - [[Startup Hero Cookbook|Startup Hero Cookbook]]
+    - [[Enterprise Hero Cookbook|Enterprise Hero Cookbook]]
+    - [[Operator Best Practices|Operator Best Practices]]
 - Functionality themes
     - [[Release and Solution Planning|Functionality-Themes#release-and-solution-planning]]
     - [[Runtime Platforms|Functionality-Themes#runtime-platforms]]
