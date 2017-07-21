@@ -17,6 +17,8 @@
 - Test execution: Selenium, Cucumber.
 
 ## CI
+- Build Pipeline: Jenkins, Bamboo, etc
+- Configuration management with Git Source Control and wrapper software
 
 ## Performance
 
