@@ -21,11 +21,26 @@
 - Configuration management with Git Source Control and wrapper software
 
 ## Performance
+- Performance tools: New Relic, Skylight
 
 ## Monitoring
+- Site stability
+- Log management with Papertrail
+- Event driven ops via Slack, Hipchat
 
 ## Documentation
+- Philosophy
+- QRC, CNF, SRB formats, role they each play.  
+- Author and improve operational process (practices and procedures).  
 
 ## Care and Feeding
+- Provide support & triage to peer teams that use the automated infrastructure. 
+- HA human operations (24x7), on-call. 
+- Customer Status self-serve - Uptime Robot, Statuspage.
 
 ## Wetware
+- Interpersonal and team.
+- Influence peer contributers.  
+- Being "agile"
+- Email Management
+- Time Management
