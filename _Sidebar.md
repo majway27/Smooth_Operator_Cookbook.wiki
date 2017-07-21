@@ -1,3 +1,4 @@
-- A
-- custom 
-- sidebar
+- [[Start Here|Home]]
+- [[Startup Hero Cookbook|Startup Hero Cookbook]]
+- [[Enterprise Hero Cookbook|Enterprise Hero Cookbook]]
+- [[Operator Best Practices|Operator Best Practices]]
