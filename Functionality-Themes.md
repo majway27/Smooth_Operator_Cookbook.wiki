@@ -1,4 +1,4 @@
-# Shared functionality themes
+# Functionality themes
 ## Release and Solution Planning
 - Collaborate with peers to release enhancements and patches.  
 - Workflow and Issue Tracking
