@@ -41,6 +41,6 @@
 ## Wetware
 - Interpersonal and team.
 - Influence peer contributers.  
-- Being "agile"
+- Being agile not fragile.  "The bendable branch weathers the storm".
 - Email Management
 - Time Management
