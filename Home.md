@@ -58,3 +58,4 @@
         - Multiple "App"
         - Large Customer Base
     - [[Operator Best Practices|Operator Best Practices]]
+        - Battle tested self-performance patterns
