@@ -38,12 +38,12 @@
     - A "*App*" team building and maintaining a product composed of code that expresses business logic.  The primary stakeholder/end user is an external "paying" customer who solves a problem with said business logic.
     - A "*DevOps*" team building and maintaining a product composed of code that expresses runtime platforms for the business logic above.  The primary stakeholder/end user is an internal customer, primarily the business logic team above.
 1. This cookbook is oriented to the team producing the runtime environment.  Please follow the link of interest:
-    - Small Team Operations "Startup Hero"
+    - [[Small Team Operations "Startup Hero"|Startup Hero Cookbook]]
         - Small team problems
         - Single "App"
         - Small Customer Base
-    - Large Team Operations "Enterprise Hero"
+    - [[Large Team Operations "Enterprise Hero"|Enterprise Hero Cookbook]]
         - Large team problems
         - Multiple "App"
         - Large Customer Base
-    - Operator Best Practices
+    - [[Operator Best Practices|Operator Best Practices]]
