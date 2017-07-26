@@ -28,10 +28,10 @@
     - [[Wetware|Functionality-Themes#wetware]]
 
 ## Intro
-1. In the old days "legacy", the "Code" made up a SAAS product, and everything underneath was "Infrastructure".  
+1. In the old days, the "**Code**" made up a SAAS product, and everything underneath was "**Infrastructure**".  
     - A small portion of infrastructure was software oriented (middleware, ops scripts, OS packages with config files), but quite a bit was bare metal with a lot of "trapped" config.
     - Example: A firewall with configuration that was not easily stored in version control or fluidly installed via automation in a implementation or disaster recovery scenario.
-1. In "modern" times, software defined infrastructure is mainstream, affordable, and mature.  
+1. In modern times, software defined infrastructure is mainstream, affordable, mature, and has a moderate learning curve.  
     - Now the majority of that "trapped" config and baremetal functionality can be programmatically defined, implemented, and maintained.  
     - The IAAS  provider operates baremetal, but it is invisible to the consumer (you).
 1. This means that modern SAAS shops often have two major production channels:
