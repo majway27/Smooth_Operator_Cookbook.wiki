@@ -28,6 +28,8 @@
     - [[Wetware|Functionality-Themes#wetware]]
 
 ## Intro
-1. test
-1. test
-1. test
+1. In the old days, the "Code" made up a SAAS product, and everything underneath was "Infrastructure".  A small portion of infrastructure was software oriented (middleware, ops scripts, OS packages with config files), but quite a bit was bare metal with a lot of "trapped" config (example a firewall with configuration that was not easily stored in version control or fluidly installed via automation in a implementation or disaster recovery scenario.
+1. In modern times, software defined infrastructure is mainstream, affordable, and mature.  Now the majority of that "trapped" config and baremetal functionality can be programmatically defined, implemented, and maintained.  The IAAS  provider operates baremetal, but it is invisible to the consumer (you).
+1. This means that SAAS shops often have two major production channels:
+- A team building and maintaining a product composed of code that expresses business logic.  The primary stakeholder/end user is an external "paying" customer who solves a problem with said business logic.
+- A team building and maintaining a product composed of code that expresses runtime platforms for the business logic above.  The primary stakeholder/end user is an internal customer, primarily the business logic team above.
