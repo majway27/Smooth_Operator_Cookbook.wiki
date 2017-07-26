@@ -43,7 +43,7 @@
     - A "**DevOps**" team 
         - Builds and maintains a **product** that expresses **state management** functionality automatically:
             - Runtime platforms for the business logic are built and held to a defined configuration.
-            - Appropriate environment receive business logic updates.
+            - Appropriate environment receives business logic updates based on lifecycle rules.
             - [[Targets themes|Functionality-Themes]].
         - The primary stakeholder/end user is an **internal** customer, primarily the business logic team above.
         - Team size typically remains small as _App_ portfolio grows.  
