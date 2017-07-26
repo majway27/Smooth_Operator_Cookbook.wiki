@@ -35,8 +35,16 @@
     - Now the majority of that "trapped" config and baremetal functionality can be programmatically defined, implemented, and maintained.  
     - The IAAS  provider operates baremetal, but it is invisible to the consumer (you).
 1. This means that modern SAAS shops often have two major production channels:
-    - A "*App*" team building and maintaining a product composed of code that expresses business logic.  The primary stakeholder/end user is an external "paying" customer who solves a problem with said business logic.
-    - A "*DevOps*" team building and maintaining a product composed of code that expresses runtime platforms for the business logic above.  The primary stakeholder/end user is an internal customer, primarily the business logic team above.
+    - A "*App*" team 
+        - Builds and maintains a product composed of code that expresses business logic.  
+        - The primary stakeholder/end user is an external "paying" customer who solves a problem with the business logic.
+        - Team size typically sees some growth alongside "App" growth.
+        - Automation is key to maintaining team responsiveness to external customers (feature and defect).
+    - A "*DevOps*" team 
+        - Builds and maintains a product composed of code that expresses runtime platforms for the business logic above.
+        - The primary stakeholder/end user is an internal customer, primarily the business logic team above.
+        - Team size typically remains small as _App_ portfolio grows.  
+        - Automation is key to maintaining team responsiveness to internal customers (feature and defect).
 1. This cookbook is oriented to the team producing the runtime environment.  Please follow the link of interest:
     - [[Small Team Operations "Startup Hero"|Startup Hero Cookbook]]
         - Small team problems
