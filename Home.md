@@ -48,6 +48,7 @@
         - The primary stakeholder/end user is an **internal** customer, primarily the business logic team above.
         - Team size typically remains small as _App_ portfolio grows.  
         - Automation is key to maintaining team responsiveness to internal customers (feature and defect).
+        - Executes "smoothly" :)
 1. This cookbook is oriented to the team producing the stage management product, _DevOps_.  Please follow the link of interest:
     - [[Small Team Operations "Startup Hero"|Startup Hero Cookbook]]
         - Small team problems
