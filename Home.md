@@ -28,13 +28,22 @@
     - [[Wetware|Functionality-Themes#wetware]]
 
 ## Intro
-1. In the old days, the "Code" made up a SAAS product, and everything underneath was "Infrastructure".  
+1. In the old days "legacy", the "Code" made up a SAAS product, and everything underneath was "Infrastructure".  
     - A small portion of infrastructure was software oriented (middleware, ops scripts, OS packages with config files), but quite a bit was bare metal with a lot of "trapped" config.
     - Example: A firewall with configuration that was not easily stored in version control or fluidly installed via automation in a implementation or disaster recovery scenario.
-1. In modern times, software defined infrastructure is mainstream, affordable, and mature.  
+1. In "modern" times, software defined infrastructure is mainstream, affordable, and mature.  
     - Now the majority of that "trapped" config and baremetal functionality can be programmatically defined, implemented, and maintained.  
     - The IAAS  provider operates baremetal, but it is invisible to the consumer (you).
-1. This means that SAAS shops often have two major production channels:
+1. This means that modern SAAS shops often have two major production channels:
     - A "*App*" team building and maintaining a product composed of code that expresses business logic.  The primary stakeholder/end user is an external "paying" customer who solves a problem with said business logic.
     - A "*DevOps*" team building and maintaining a product composed of code that expresses runtime platforms for the business logic above.  The primary stakeholder/end user is an internal customer, primarily the business logic team above.
-1. This cookbook is oriented to the team producing the runtime environment.
+1. This cookbook is oriented to the team producing the runtime environment.  Please follow the link of interest:
+    - Small Team Operations "Startup Hero"
+        - Small team problems
+        - Single "App"
+        - Small Customer Base
+    - Large Team Operations "Enterprise Hero"
+        - Large team problems
+        - Multiple "App"
+        - Large Customer Base
+    - Operator Best Practices
