@@ -36,7 +36,7 @@
     - The IAAS  provider operates baremetal, but it is invisible to the consumer (you).
 1. This means that modern SAAS shops often have two major production channels:
     - One or more "**App**" teams 
-        - Builds and maintains a **product** that expresses business logic functionality.  
+        - Builds and maintains a **product** that expresses **Business Logic** functionality.  
         - The primary stakeholder/end user is an **external** "paying" customer who solves a problem with the business logic.
         - Team size typically sees some growth alongside _App_ growth.
         - Automation is key to maintaining team responsiveness to **external** customers (feature and defect).
