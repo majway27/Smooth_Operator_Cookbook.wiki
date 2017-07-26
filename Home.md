@@ -28,6 +28,6 @@
     - [[Wetware|Functionality-Themes#wetware]]
 
 ## Intro
-1 test
-1 test
-1 test
+1. test
+1. test
+1. test
