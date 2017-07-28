@@ -12,31 +12,29 @@
 - Containers
 - General Linux Sysadmin
 
-## Automated Testing
-- Integration, Unit style approaches
-- Test execution: Selenium, Cucumber.
-
 ## CI
 - Build Pipeline: Jenkins, Bamboo, etc
 - Configuration management with Git Source Control and wrapper software
 
-## Performance
-- Performance tools: New Relic, Skylight
-
-## Monitoring
-- Site stability
-- Log management with Papertrail
-- Event driven ops via Slack, Hipchat
-
-## Documentation
-- Philosophy
-- QRC, CNF, SRB formats, role they each play.  
-- Author and improve operational process (practices and procedures).  
+## Reliability
+- Automated Testing
+    - Integration, Unit style approaches
+    - Test execution: Selenium, Cucumber.
+- Monitoring
+    - Site stability
+    - Log management with Papertrail
+    - Event driven ops via Slack, Hipchat
+- Performance
+    - Tools: New Relic, Skylight
 
 ## Care and Feeding
 - Provide support & triage to peer teams that use the automated infrastructure. 
 - HA human operations (24x7), on-call. 
 - Customer Status self-serve - Uptime Robot, Statuspage.
+- Documentation
+    - Philosophy
+    - QRC, CNF, SRB formats, role they each play.  
+    - Author and improve operational process (practices and procedures). 
 
 ## Wetware
 - Interpersonal and team.
