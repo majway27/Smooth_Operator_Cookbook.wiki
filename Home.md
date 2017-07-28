@@ -17,11 +17,10 @@
     - [[Enterprise Hero Cookbook|Enterprise Hero Cookbook]]
     - [[Operator Best Practices|Operator Best Practices]]
 - Functionality themes
-    - [[Solution Planning|Functionality-Themes#solution-planning]]
+    - [[Planning|Functionality-Themes#planning]]
     - [[Runtime|Functionality-Themes#runtime]]
     - [[Reliability|Functionality-Themes#reliability]]
     - [[Care and Feeding|Functionality-Themes#care-and-feeding]]
-    - [[Wetware|Functionality-Themes#wetware]]
 
 ## Intro
 1. In the old days, the "**Code**" made up a SAAS product, and everything underneath was "**Infrastructure**".  
