@@ -17,13 +17,9 @@
     - [[Enterprise Hero Cookbook|Enterprise Hero Cookbook]]
     - [[Operator Best Practices|Operator Best Practices]]
 - Functionality themes
-    - [[Release and Solution Planning|Functionality-Themes#release-and-solution-planning]]
-    - [[Runtime Platforms|Functionality-Themes#runtime-platforms]]
-    - [[Automated Testing|Functionality-Themes#automated-testing]]
-    - [[CI|Functionality-Themes#ci]]
-    - [[Performance|Functionality-Themes#performance]]
-    - [[Monitoring|Functionality-Themes#monitoring]]
-    - [[Documentation|Functionality-Themes#documentation]]
+    - [[Solution Planning|Functionality-Themes#solution-planning]]
+    - [[Runtime|Functionality-Themes#runtime]]
+    - [[Reliability|Functionality-Themes#reliability]]
     - [[Care and Feeding|Functionality-Themes#care-and-feeding]]
     - [[Wetware|Functionality-Themes#wetware]]
 
