@@ -1,11 +1,18 @@
 # Functionality themes
-## Solution Planning
-- Collaborate with peers to _release_ enhancements and patches.  
-- Workflow and Issue Tracking
-- Define and implement solutions.  
-- Change Management details such as implementation steps, rollback plan, required actors. 
-- Functional and Technical spec.  
-- Solution/Software Lifecycle and roadmap.
+## Planning
+- Solution
+    - Collaborate with peers to _release_ enhancements and patches.  
+    - Workflow and Issue Tracking
+    - Define and implement solutions.  
+    - Change Management details such as implementation steps, rollback plan, required actors. 
+    - Functional and Technical spec.  
+    - Solution/Software Lifecycle and roadmap.
+- Wetware
+    - Interpersonal and team.
+    - Influence peer contributors.  
+    - Being agile not fragile.  "The bendable branch weathers the storm".
+    - Email Management
+    - Time Management
 
 ## Runtime
 - Platforms
@@ -37,11 +44,4 @@
 - Documentation
     - Philosophy
     - QRC, CNF, SRB formats, role they each play.  
-    - Author and improve operational process (practices and procedures). 
-
-## Wetware
-- Interpersonal and team.
-- Influence peer contributers.  
-- Being agile not fragile.  "The bendable branch weathers the storm".
-- Email Management
-- Time Management
+    - Author and improve operational process (practices and procedures).
