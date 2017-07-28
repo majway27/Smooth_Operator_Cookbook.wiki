@@ -1,6 +1,6 @@
 # Functionality themes
-## Release and Solution Planning
-- Collaborate with peers to release enhancements and patches.  
+## Solution Planning
+- Collaborate with peers to _release_ enhancements and patches.  
 - Workflow and Issue Tracking
 - Define and implement solutions.  
 - Change Management details such as implementation steps, rollback plan, required actors. 
