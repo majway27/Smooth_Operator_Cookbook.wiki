@@ -7,14 +7,14 @@
 - Functional and Technical spec.  
 - Solution/Software Lifecycle and roadmap.
 
-## Runtime Platforms
-- Cloud Infrastructure Providers (AWS, etc)
-- Containers
-- General Linux Sysadmin
-
-## CI
-- Build Pipeline: Jenkins, Bamboo, etc
-- Configuration management with Git Source Control and wrapper software
+## Runtime
+- Platforms
+    - Cloud Infrastructure Providers (AWS, etc)
+    - Containers
+    - General Linux Sysadmin
+- CI
+    - Build Pipeline: Jenkins, Bamboo, etc
+    - Configuration management with Git Source Control and wrapper software
 
 ## Reliability
 - Automated Testing
