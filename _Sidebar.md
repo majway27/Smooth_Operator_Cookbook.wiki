@@ -1,5 +1,5 @@
 - [[Start Here|Home]]
 - [[Startup Hero Cookbook|Startup Hero Cookbook]]
-    - [[Chapter 1|SH-CH1]]
+    - [[Chapter 1|SH Chapter1]]
 - [[Enterprise Hero Cookbook|Enterprise Hero Cookbook]]
 - [[Operator Best Practices|Operator Best Practices]]
