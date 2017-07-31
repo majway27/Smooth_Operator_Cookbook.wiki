@@ -1,5 +1,5 @@
 ## Preface
-- In the beginning you had a friend with an app idea, and it was good.  It's glory is currently trapped in a development laptop which was a problem.  The good news is that you know how to fix the problem.
+- In the beginning you had a friend with an app idea, and it was good.  Its glory is trapped in a development laptop (problem).  Luckily you can help.
 
 ## The Plan
 - Build a runtime platform in AWS with these tools:
