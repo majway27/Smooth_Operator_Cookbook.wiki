@@ -34,8 +34,9 @@
 - Performance
     - Tools: New Relic, Skylight
 - Security
-    - TLS and edge proxy
-    - Audit
+    - TLS and Service Provider Identity (SSL Cert)
+    - Edge proxy
+    - Access Control (MFA) and Audit
 
 ## Care and Feeding
 - Provide support & triage to peer teams that use the automated infrastructure. 
