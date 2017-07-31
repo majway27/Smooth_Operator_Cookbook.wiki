@@ -9,7 +9,6 @@
 ## Solution Technical Spec
 - Build a AWS based runtime platform with these selected tools:
 ![Roadmap](https://github.com/majway27/Smooth_Operator_Cookbook/blob/master/roadmap-startup-awsnative.png).
-test
 
 ### [[SH-Chapter1 "In the beginning"|SH Chapter1]]
 - AWS account
