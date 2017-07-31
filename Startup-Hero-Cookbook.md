@@ -1,15 +1,15 @@
 ## Preface
-- In the beginning you had a friend with "The Killer App&trade;" (_TKA_), and it was good.  Its glory is trapped in a development laptop (problem).  Luckily you can help.
+- In the beginning you had a friend with "The Killer App&trade;" (_TKA_), and it was good.  Its glory is trapped in a offline development laptop (problem).  Luckily you can help.
 
 ## Solution Functional Spec
-- A comprehensive runtime platform is needed to host _TKA_ that utilizes [[functionality themes|Functionality-Themes]].
+- A comprehensive runtime platform is needed to host _TKA_ that utilizes [[functionality themes|Functionality-Themes]].  The integration test pass condition is being able to access the app from the public internet.
 
 ## Solution Technical Spec
 - Build a AWS based runtime platform with these selected tools:
 ![Roadmap](https://github.com/majway27/Smooth_Operator_Cookbook/blob/master/roadmap-startup-awsnative.png).
 test
 
-SH-Chapter1
+SH-Chapter1 
 SH-CH2
 SH-CH3
 SH-CH4
