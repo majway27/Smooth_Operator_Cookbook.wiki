@@ -11,8 +11,11 @@
 ![Roadmap](https://github.com/majway27/Smooth_Operator_Cookbook/blob/master/roadmap-startup-awsnative.png).
 test
 
-SH-Chapter1 
-SH-CH2
+### SH-Chapter1 "In the beginning"
+- AWS account
+- VPC
+- EC2
+SH-Chapter2
 SH-CH3
 SH-CH4
 SH-CH5
