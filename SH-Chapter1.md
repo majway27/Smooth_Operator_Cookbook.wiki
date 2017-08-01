@@ -17,10 +17,10 @@
     - Install Google Authenticator, Setup via camera or entering key.  Via a different browser (ie if Chrome use Firefox, etc) test login and MFA code to validate.
     - If successful login in different browser, your all set.
 1. IAM, Bootstrapping our CLI
-    - Set a friendly sign-in link (https://majway27-2.signin.aws.amazon.com/console)
+    - Set a friendly sign-in link (https://myprojectname.signin.aws.amazon.com/console)
     - Create a non-root user for ops work in GUI, save in LastPass.  
         - **Create User** in IAM.
-        - example _User Name:_ majway-admin
+        - example _User Name:_ myprojectname-admin
         - _Console Password:_ Generate nasty password in lastpass, set here.
         - Programmatic access and AWS Management Console access
         - No password set on first login.
@@ -28,6 +28,9 @@
         - Create group "admins", AdministratorAccess policy.
         - **Next: Review**.  Should show our choices.  **Create User**
         - User should be created, details shown.  Grab Access key ID, Secret Key and store in LastPass
+        - MFA this user
+    - **Use this non-root, admin user for all further GUI/console operations.
+    - Set Access Key ID and Secret Key values in the AWS CLI tool in c9.
 
 
 
