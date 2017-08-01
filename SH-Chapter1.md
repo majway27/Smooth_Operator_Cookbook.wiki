@@ -9,26 +9,25 @@
 1. sudo pip install awscli --upgrade
 ### Create an AWS account (30m)
 1. MFA the root account
-- Account in upper right of console
-- Security Credentials
-- Click past message into Sec. Credentials
-- Multi-Factor Authentication (MFA)
-- **Activate MFA**, **A virtual MFA device**, **Next Step**
-- Install Google Authenticator, Setup via camera or entering key.  Via a different browser (ie if Chrome use Firefox, etc) test login and MFA code to validate.
-- If successful login in different browser, your all set.
-
+    - Account in upper right of console
+    - Security Credentials
+    - Click past message into Sec. Credentials
+    - Multi-Factor Authentication (MFA)
+    - **Activate MFA**, **A virtual MFA device**, **Next Step**
+    - Install Google Authenticator, Setup via camera or entering key.  Via a different browser (ie if Chrome use Firefox, etc) test login and MFA code to validate.
+    - If successful login in different browser, your all set.
 1. IAM, Bootstrapping our CLI
-- Set a friendly sign-in link (https://majway27-2.signin.aws.amazon.com/console)
-- Create a non-root user for ops work in GUI, save in LastPass.  
-    - **Create User** in IAM.
-    - example _User Name:_ majway-admin
-    - _Console Password:_ Generate nasty password in lastpass, set here.
-    - Programmatic access and AWS Management Console access
-    - No password set on first login.
-    - **Next: Permissions**
-    - Create group "admins", AdministratorAccess policy.
-    - **Next: Review**.  Should show our choices.  **Create User**
-    - User should be created, details shown.  Grab Access key ID, Secret Key and store in LastPass
+    - Set a friendly sign-in link (https://majway27-2.signin.aws.amazon.com/console)
+    - Create a non-root user for ops work in GUI, save in LastPass.  
+        - **Create User** in IAM.
+        - example _User Name:_ majway-admin
+        - _Console Password:_ Generate nasty password in lastpass, set here.
+        - Programmatic access and AWS Management Console access
+        - No password set on first login.
+        - **Next: Permissions**
+        - Create group "admins", AdministratorAccess policy.
+        - **Next: Review**.  Should show our choices.  **Create User**
+        - User should be created, details shown.  Grab Access key ID, Secret Key and store in LastPass
 
 
 
