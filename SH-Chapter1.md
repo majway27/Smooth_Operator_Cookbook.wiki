@@ -1,4 +1,6 @@
 # Chapter 1
+## Notes
+- We are going to shoot right past several best practices (password complexity policy, etc).  As time permits we will circle back and detail.
 ## In the beginning
 ### Create a c9.io account/workspace (15m)
 1. Name/Description, whatever you want
