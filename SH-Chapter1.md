@@ -31,7 +31,7 @@
         - **Next: Review**.  Should show our choices.  **Create User**
         - User should be created, details shown.  Grab Access key ID, Secret Key and store in LastPass
         - MFA this user
-    - **Use this non-root, admin user for all further GUI/console operations.
+    - **Use this non-root, admin user for all further GUI/console operations.**
     - Set Access Key ID and Secret Key values in the AWS CLI tool in c9.
 
 
