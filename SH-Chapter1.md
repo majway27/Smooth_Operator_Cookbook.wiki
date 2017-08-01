@@ -9,7 +9,10 @@
 1. sudo pip install awscli --upgrade
 ### Create an AWS account
 1. IAM
-- Create a non-root user for ops work.
+- Create a non-root user for ops work in GUI
+    - example _User Name:_ majway-admin
+    - _Console Password:_ Generate nasty password in lastpass, set here.
+    - Programmatic access and AWS Management Console access, Don't need a password set on first login.
 - MFA the root account
 - Create a friendly sign-in link (https://majway27-2.signin.aws.amazon.com/console)
 - Add a user, full admin perms.
