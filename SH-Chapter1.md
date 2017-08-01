@@ -8,7 +8,17 @@
 1. sudo apt-get update && sudo apt-get install -y python-pip libpython-dev python-dev
 1. sudo pip install awscli --upgrade
 ### Create an AWS account (30m)
+1. MFA the root account
+- Account in upper right of console
+- Security Credentials
+- Click past message into Sec. Credentials
+- Multi-Factor Authentication (MFA)
+- **Activate MFA**, ** A virtual MFA device**, **Next Step**
+- Install Google Authenticator, Setup via camera or entering key.  Via a different browser (ie if Chrome use Firefox, etc) test login and MFA code to validate.
+- If successful login in different browser, your all set.
+
 1. IAM, Bootstrapping our CLI
+- Set a friendly sign-in link (https://majway27-2.signin.aws.amazon.com/console)
 - Create a non-root user for ops work in GUI, save in LastPass.  
     - **Create User** in IAM.
     - example _User Name:_ majway-admin
@@ -21,6 +31,5 @@
     - User should be created, details shown.  Grab Access key ID, d5COvsZemng15uuzT2+8dIKbXz3nwdkNRc9yS0EN and store in LastPass
 
 
-- MFA the root account
-- Create a friendly sign-in link (https://majway27-2.signin.aws.amazon.com/console)
-- Add a user, full admin perms.
+
+
