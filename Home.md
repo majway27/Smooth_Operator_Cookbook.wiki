@@ -1,11 +1,13 @@
 # Welcome to the Smooth Operator Cookbook (SOC).
 ## Thanks for checking this out.  All content is _subject to change_ and falls under the Creative Commons Public Domain.
-## Definitions/FAQs
+## Definitions/FAQs/Important Signage
 - **"Smooth"** in this context implies the following inherent attributes: "expedient", "functional", "reliable", "reproducible".
 - **"Operator"** means doing DevOpsy stuff, an actor in engineering activities.  A 2017 operator collaborates to produce solutions in a highly abstracted and software defined runtime environment (opposed to racks of baremetal and special snowflake glue scripts).
 - **"Cookbook"** in this context means suggested solutions based on accumulated real-world experience of the author(s).  We don't pretend this is your best option, but simply approaches that we have found valuable (and confirmed to work).
 - **"Startup"** is used generically to be representative of small team operational concerns.
 - **"Enterprise"** is used generically to be representative of large team operational concerns.
+- ($) Will be used to indicate care must be exercised to avoid undesirable financial impact.
+- (!) Will be used to indicate a important point.
 
 ## Proper Mission Statement
 - **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics that the author(s) think(s) other peers of varying skill-sets would find valuable.
