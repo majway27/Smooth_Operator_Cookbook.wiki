@@ -1,5 +1,6 @@
 # Chapter 1
-## Notes
+## Preface & Notes
+- I'm so pumped to see you here.  With analysis and design complete, the journey of a thousand steps starts with account creation and user setup. 
 - We are going to shoot right past several best practices (password complexity policy, cloudwatch billing alarm, etc).  As time permits we will circle back and detail.
 - ($) c9 offers a free tier, that allows one private workspace.  This works well for our purposes.
 - ($) AWS offers a free tier for many of it's services.  We will only utilize free tier as we proceed in this document. 
