@@ -42,7 +42,9 @@
         - c9 bash shell
         - vi ~/.aws/credentials
         - Under [default] block, set aws_access_key_id aws_secret_access_key values.
-        - Validate: **aws iam list-users** should return _{ "Users": [ { "UserName": "myprojectname-admin".._ 
+        - Validate: **aws iam list-users** should return _{ "Users": [ { "UserName": "myprojectname-admin".._
 
-
-
+### Review (5m)
+- c9 for a portable, highly accessible, state-retaining workspace
+- quick AWS cli setup
+- non-root user for tasks
