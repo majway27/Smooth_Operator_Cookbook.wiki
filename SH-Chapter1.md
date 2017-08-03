@@ -5,7 +5,7 @@
 - ($) c9 offers a free tier, that allows one private workspace.  This works well for our purposes.
 - ($) AWS offers a [free tier](https://aws.amazon.com/free) for many of it's services.  There are a couple ways to Shoot Yourself in the Foot&trade; (**$**) here.
     - We will only utilize free tier as we proceed in this document.
-    - You must be careful as you can start to incur charges if you experiment and leave things running, start other services outside of this tutorial, or utilize free tier eligible services above their "free" limits.
+    - Charges can incur if you leave things running, start other services outside of this tutorial, or utilize free tier eligible services above their "free" limits.  Read and understand the free tier guide linked above.
 ## In the beginning
 ### Create a c9.io account/workspace (15m)
 1. Name/Description, whatever you want
