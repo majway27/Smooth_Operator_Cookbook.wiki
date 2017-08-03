@@ -8,7 +8,7 @@
 - **"Enterprise"** is used generically to be representative of large team operational concerns.
 - **($)** Will be used to indicate care must be exercised to avoid undesirable financial impact.
 - **(!)** Will be used to indicate a important point.
-- You'll see some trademark symbols used on things that aren't real brands or products.  This is an IT cultural custom to signal hard-learned lessons or highly prevalent concepts.
+- **&trade;** You'll see some trademark symbols used on things that aren't real brands or products.  This is an IT cultural custom to signal hard-learned lessons or highly prevalent concepts.
 
 ## Proper Mission Statement
 - **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics that the author(s) think(s) other peers of varying skill-sets would find valuable.
