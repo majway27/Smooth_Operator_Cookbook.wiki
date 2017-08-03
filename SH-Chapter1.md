@@ -9,9 +9,11 @@
 1. Name/Description, whatever you want
 1. Private, Ruby workspace
 ### Setup AWS CLI in c9 (5m)
+1. c9 bash shell
 1. sudo apt-get install python3.4
 1. sudo apt-get update && sudo apt-get install -y python-pip libpython-dev python-dev
 1. sudo pip install awscli --upgrade
+1. Validate install, **aws -version** should return usage information.
 ### Create an AWS account (30m)
 1. MFA the root account
     - Account in upper right of console
@@ -34,9 +36,13 @@
         - **Next: Review**.  Should show our choices.  **Create User**
         - User should be created, details shown.  Grab Access key ID, Secret Key and store in LastPass
         - MFA this user
+        - Validate via login in different browser.
     - **Use this non-root, admin user for all further GUI/console operations.**
     - Set Access Key ID and Secret Key values in the AWS CLI tool in c9.
-### Chapter 1 Recap
+        - c9 bash shell
+        - vi ~/.aws/credentials
+        - Under [default] block, set aws_access_key_id aws_secret_access_key values.
+        - Validate: **aws iam list-users** should return _{ "Users": [ { "UserName": "myprojectname-admin".._ 
 
 
 
