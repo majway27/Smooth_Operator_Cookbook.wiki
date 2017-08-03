@@ -13,9 +13,9 @@
 ### Setup AWS CLI in c9 (5m)
 1. c9 bash shell
 1. `sudo apt-get install python3.4`
-1. sudo apt-get update && sudo apt-get install -y python-pip libpython-dev python-dev
-1. sudo pip install awscli --upgrade
-1. Validate install, **aws -version** should return usage information.
+1. `sudo apt-get update && sudo apt-get install -y python-pip libpython-dev python-dev`
+1. `sudo pip install awscli --upgrade`
+1. Validate install, `aws -version` should return usage information.
 ### Create an AWS account (30m)
 1. MFA the root account
     - Account in upper right of console
