@@ -11,8 +11,9 @@
 - **&trade;** You'll see some trademark symbols used on things that aren't real brands or products.  This is an IT cultural custom to signal hard-learned lessons or highly prevalent concepts.
 
 ## Proper Mission Statement
-- **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics that the author(s) think(s) other peers of varying skill-sets would find valuable.
-- **Feedback:** Collaborative interaction is welcome, the author(s) see this as a living document.
+- **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics.
+- **Audience:** Anyone with a interest in the subject matter.  Tasks that are easily googled & executed will be skimmed over.
+- **Feedback:** Collaborative interaction is welcome, the author(s) see this as a living document.  Please use project's issue tracker to submit questions, comments, concerns.
 
 ## Structure
 - Segment by need:
