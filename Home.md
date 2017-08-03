@@ -9,6 +9,9 @@
 - **($)** Will be used to indicate care must be exercised to avoid undesirable financial impact.
 - **(!)** Will be used to indicate a important point.
 - **&trade;** You'll see some trademark symbols used on things that aren't real brands or products.  This is an IT cultural custom to signal hard-learned lessons or highly prevalent concepts.
+- Tricky stuff 
+    - Means `type this command`
+    - Means **Click this Button**
 
 ## Proper Mission Statement
 - **Scope and Intent:** The goal of the SOC is to share knowledge of (software) platform and runtime engineering topics.
