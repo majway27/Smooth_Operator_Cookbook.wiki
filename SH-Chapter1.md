@@ -42,9 +42,9 @@
     - **Use this non-root, admin user for all further GUI/console operations.**
     - Set Access Key ID and Secret Key values in the AWS CLI tool in c9.
         - c9 bash shell
-        - vi ~/.aws/credentials
+        - `vi ~/.aws/credentials`
         - Under [default] block, set aws_access_key_id aws_secret_access_key values.
-        - Validate: **aws iam list-users** should return 
+        - Validate: `aws iam list-users` should return 
             > { "Users": [ { "UserName": "myprojectname-admin"..
 
 ### Review (5m)
