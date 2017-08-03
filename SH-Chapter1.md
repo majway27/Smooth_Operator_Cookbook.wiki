@@ -3,7 +3,7 @@
 - I'm so pumped to see you here.  With analysis and design complete, the journey of a thousand steps starts with account creation and user setup. 
 - We are going to shoot right past several best practices (password complexity policy, cloudwatch billing alarm, etc).  As time permits we will circle back and detail.
 - ($) c9 offers a free tier, that allows one private workspace.  This works well for our purposes.
-- ($) AWS offers a free tier for many of it's services.  We will only utilize free tier as we proceed in this document. 
+- ($) AWS offers a [free tier](https://aws.amazon.com/free) for many of it's services.  We will only utilize free tier as we proceed in this document. 
  You must be careful as you can start to incur charges if you experiment and leave things running or start other services outside of this tutorial.
 ## In the beginning
 ### Create a c9.io account/workspace (15m)
