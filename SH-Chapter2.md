@@ -9,10 +9,9 @@
     - `aws ec2 describe-vpcs` 
        > {"Vpcs": [{"VpcId": "vpc-...
         - We get a default, single VPC.
-    - Since we only have one VPC currently, it is the **Default**.
     - `aws ec2 describe-subnets` 
        > {"Subnets": [{"AvailabilityZone": "us-...
-        - Take note of the first block's "SubnetId", we'll use that later, ex: "SubnetId": "subnet-***" 
+        - We get 6 already setup.  Take note of the first block's "SubnetId", we'll use that later, ex: "SubnetId": "subnet-***" 
     - `aws ec2 describe-security-groups`
        > {"SecurityGroups": [{"IpPermissionsEgress": "Ip...
         - We get a default, single SG ( **(!)** and it is W.I.D.E. open).  Take note of the "GroupId", ex: "GroupId": "sg-..
