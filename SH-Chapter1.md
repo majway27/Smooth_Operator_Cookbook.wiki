@@ -40,6 +40,7 @@
         - MFA this user
         - Validate via login in different browser.
     - **Use this non-root, admin user for all further GUI/console operations.**
+### Finish CLI Setup (10m)
     - Set Access Key ID and Secret Key values in the AWS CLI tool in c9.
         - c9 bash shell
         - `vi ~/.aws/credentials`
@@ -48,7 +49,6 @@
             > { "Users": [ { "UserName": "myprojectname-admin"..
     - Finally, let's choose a region:
         - `aws configure set default.region us-east-1`
-
 ### Review (5m)
 - c9 for a portable, highly accessible, state-retaining workspace
 - quick AWS cli setup
