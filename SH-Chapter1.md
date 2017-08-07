@@ -50,6 +50,6 @@
 1. Finally, let's choose a region:
     - `aws configure set default.region us-east-1`
 ### Review (5m)
-- c9 for a portable, highly accessible, state-retaining workspace
-- quick AWS cli setup
-- non-root user for tasks
+1. c9 for a portable, highly accessible, state-retaining workspace
+1. Quick AWS cli setup
+1. Non-root user for tasks
