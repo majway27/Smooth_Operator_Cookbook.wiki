@@ -11,10 +11,13 @@
 ![Roadmap](https://github.com/majway27/Smooth_Operator_Cookbook/blob/master/roadmap-startup-awsnative.png)
 
 ### [[SH-Chapter1 "In the beginning"|SH Chapter1]]
-- AWS account
+- Create a c9.io account
+- Setup AWS CLI in c9
+- Create an AWS account
+- Finish CLI Setup
+### [[SH-Chapter2 "That new VPC smell"|SH Chapter2]]
 - VPC
 - EC2
-### SH-Chapter2
 ### SH-CH3
 ### SH-CH4
 ### SH-CH5
