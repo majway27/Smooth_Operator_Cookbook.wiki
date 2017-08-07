@@ -34,6 +34,7 @@
 - Slack
 - UptimeRobot
 ### [[SH-Chapter6 "The More Things Change.."|SH Chapter6]]
+- OpenVPN
 - WIP
 ### [[SH-Chapter7 "WIP"|SH Chapter7]]
 ### [[SH-Chapter8 "WIP"|SH Chapter8]]
