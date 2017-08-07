@@ -18,10 +18,10 @@
 ### [[SH-Chapter2 "That new VPC smell"|SH Chapter2]]
 - VPC
 - EC2
-### SH-CH3
-### SH-CH4
-### SH-CH5
-### SH-CH6
-### SH-CH7
-### SH-CH8
-### SH-CH9
+### [[SH-Chapter3 "WIP"|SH Chapter3]]
+### [[SH-Chapter4 "WIP"|SH Chapter4]]
+### [[SH-Chapter5 "WIP"|SH Chapter5]]
+### [[SH-Chapter6 "WIP"|SH Chapter6]]
+### [[SH-Chapter7 "WIP"|SH Chapter7]]
+### [[SH-Chapter8 "WIP"|SH Chapter8]]
+### [[SH-Chapter9 "WIP"|SH Chapter9]]
