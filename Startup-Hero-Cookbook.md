@@ -13,14 +13,26 @@
 ### [[SH-Chapter1 "In the beginning"|SH Chapter1]]
 - Create a c9.io account
 - Setup AWS CLI in c9
-- Create an AWS account
+- Create an AWS account (MFA, IAM)
 - Finish CLI Setup
 ### [[SH-Chapter2 "That new VPC smell"|SH Chapter2]]
 - VPC
 - EC2
-### [[SH-Chapter3 "WIP"|SH Chapter3]]
-### [[SH-Chapter4 "WIP"|SH Chapter4]]
-### [[SH-Chapter5 "WIP"|SH Chapter5]]
+- Domain/DNS
+- Route53
+### [[SH-Chapter3 "Oh Danny Boy, the pipes, the pipes are calling"|SH Chapter3]]
+- CodeCommit
+- CodePipeline
+- CodeDeploy
+### [[SH-Chapter4 "Elastic and Fantastic"|SH Chapter4]]
+- ELB
+- Autoscale
+- Certificate Manager
+### [[SH-Chapter5 "Eye in the Sky"|SH Chapter5]]
+- PaperTrail
+- Cloudwatch
+- Slack
+- UptimeRobot
 ### [[SH-Chapter6 "WIP"|SH Chapter6]]
 ### [[SH-Chapter7 "WIP"|SH Chapter7]]
 ### [[SH-Chapter8 "WIP"|SH Chapter8]]
