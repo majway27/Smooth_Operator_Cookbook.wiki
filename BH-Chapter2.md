@@ -20,8 +20,14 @@
     - We'll need an AMI for our EC2 instance.  For testing purposes, let's use a generic Wordpress with onboard db.  At the time of this writing ami-a9222cbf was a us-east-1 AMI ID for [WordPress AMI](https://aws.amazon.com/marketplace/fulfillment?productId=7d426cb7-9522-4dd7-a56b-55dd8cc1c8d0&launch=manualLaunch).
     - We'll need a keypair for ec2 resources going forward.  
         - `aws ec2 create-key-pair --key-name MyKeyPair`
-           > {"SecurityGroups": [{"IpPermissionsEgress": "Ip...
-    - `aws ec2 run-instances --image-id ami-xxxxxxxx --count 1 --instance-type t1.micro --key-name MyKeyPair --security-group-ids sg-xxxxxxxx --subnet-id subnet-xxxxxxxx`
+           > {"KeyMaterial": "-----BEGIN RSA PRIVATE KEY--...
+        - (!) Capture the "KeyMaterial" value into a file mykeypair.pem locally in c9.
+            - `vi ~/.ssh/mykeypair.pem`
+            - Paste entire KeyMaterial value into file, starting with **-----BEGIN RSA**.. up to ..**PRIVATE KEY-----**, everything between.
+            - `chmod 600 ~/.ssh/mykeypair.pem`
+    - Instance type: Currently t2.micro is free tier eligible.
+    - We have the minimal inputs, let's give it a shot:
+        - `aws ec2 run-instances --image-id ami-xxxxxxxx --count 1 --instance-type t2.micro --key-name MyKeyPair --security-group-ids sg-xxxxxxxx --subnet-id subnet-xxxxxxxx`
 
 ### Review (5m)
 - We now have a functional, basic virtual private cloud, congratulations!
