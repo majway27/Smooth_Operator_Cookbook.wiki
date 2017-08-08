@@ -1,4 +1,4 @@
 - [[Start Here|Home]]
-- [[Startup Hero Cookbook|Startup Hero Cookbook]]
+- [[Bootstrap Hero Cookbook|Bootstrap Hero Cookbook]]
 - [[Enterprise Hero Cookbook|Enterprise Hero Cookbook]]
 - [[Operator Best Practices|Operator Best Practices]]
