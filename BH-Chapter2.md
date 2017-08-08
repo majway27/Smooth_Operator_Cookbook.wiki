@@ -15,7 +15,8 @@
     - `aws ec2 describe-security-groups`
        > {"SecurityGroups": [{"IpPermissionsEgress": "Ip...
         - We get a default, single SG ( **(!)** and it is W.I.D.E. open).  Take note of the "GroupId", ex: "GroupId": "sg-..
-1. Create an EC2 Instance
+1. Ultimately, our goal is to stand up a runtime platform.  At a minimum that means a vpc and a compute resource.  We will create an EC2 instance.
+    - We'll need an AMI for our EC2 instance.  For testing purposes, let's use a generic Wordpress with onboard db.  At the time of this writing ami-a9222cbf was an AMI ID for [WordPress AMI](https://aws.amazon.com/marketplace/fulfillment?productId=7d426cb7-9522-4dd7-a56b-55dd8cc1c8d0&launch=manualLaunch). 
     - `aws ec2 run-instances --image-id ami-xxxxxxxx --count 1 --instance-type t1.micro --key-name MyKeyPair --security-group-ids sg-xxxxxxxx --subnet-id subnet-xxxxxxxx`
 ### Review (5m)
 - We now have a functional, basic virtual private cloud, congratulations!
