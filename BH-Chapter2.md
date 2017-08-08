@@ -27,6 +27,7 @@
     - Instance type: Currently t2.micro is free tier eligible.
     - We have the minimal inputs, let's give it a shot.  Here is an example:
         - `aws ec2 run-instances --image-id ami-a9222cbf --count 1 --instance-type t2.micro --key-name MyKeyPair --security-group-ids sg-.. --subnet-id subnet-..`
+        - Validation: 
         
 
 ### Review (5m)
