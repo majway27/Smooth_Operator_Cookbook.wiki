@@ -17,7 +17,8 @@
         - We get 6 already setup.  Take note of the first block's "SubnetId", we'll use that later, ex: "SubnetId": "subnet-***" 
     - `aws ec2 describe-security-groups`
        > {"SecurityGroups": [{"IpPermissionsEgress": "Ip...
-        - We get a default, single SG ( **(!)** and it is W.I.D.E. open).  Take note of the "GroupId", ex: "GroupId": "sg-..
+        - We get a default, single SG.  Take note of the "GroupId", ex: "GroupId": "sg-..
+        - We need to change the source from the members of the SG to the world.
 1. Ultimately, our goal is to stand up a runtime platform.  At a minimum that means a vpc and a compute resource.  We will create an EC2 instance.
     - We'll need an AMI for our EC2 instance.  For testing purposes, let's use a generic Wordpress with onboard db.  At the time of this writing ami-a9222cbf was a us-east-1 AMI ID for [WordPress AMI](https://aws.amazon.com/marketplace/fulfillment?productId=7d426cb7-9522-4dd7-a56b-55dd8cc1c8d0&launch=manualLaunch).
     - We'll need a keypair for ec2 resources going forward.  
