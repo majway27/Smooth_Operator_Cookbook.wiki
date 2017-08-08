@@ -3,6 +3,8 @@
 - Today we'll focus on creating the "concrete floor" of our platform.
 - As time permits I'll swing back around and looks at Route Tables, IGWs, etc.
 - ($) A VPC is free (includes child objects like subnets, etc).
+- ($) EC2 has a free tier, at time of writing 750 hours a month of t2.micro linux.  Some flexibility here, you could run 1 a month, or two, each for half a month, etc.  The instance type and hours are the things to watch.
+- ($) As you play with EC2 instances, keep in mind that you automatically get charged for the full hour on startup, even if you terminate it before the first hour of runtime completes.
 - (!) AMIs are region specific. 
 ## That new VPC smell
 ### Check it out (15m)
@@ -26,8 +28,9 @@
             - Paste entire KeyMaterial value into file, starting with **-----BEGIN RSA**.. up to ..**PRIVATE KEY-----**, everything between.
             - `chmod 600 ~/.ssh/mykeypair.pem`
     - Instance type: Currently t2.micro is free tier eligible.
-    - We have the minimal inputs, let's give it a shot:
-        - `aws ec2 run-instances --image-id ami-xxxxxxxx --count 1 --instance-type t2.micro --key-name MyKeyPair --security-group-ids sg-xxxxxxxx --subnet-id subnet-xxxxxxxx`
+    - We have the minimal inputs, let's give it a shot.  Here is an example:
+        - `aws ec2 run-instances --image-id ami-a9222cbf --count 1 --instance-type t2.micro --key-name MyKeyPair --security-group-ids sg-.. --subnet-id subnet-..`
+        
 
 ### Review (5m)
 - We now have a functional, basic virtual private cloud, congratulations!
