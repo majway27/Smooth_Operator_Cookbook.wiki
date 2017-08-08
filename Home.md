@@ -4,7 +4,7 @@
 - **"Smooth"** in this context implies the following inherent attributes: "expedient", "functional", "reliable", "reproducible".
 - **"Operator"** means doing DevOpsy stuff, an actor in engineering activities.  A 2017 operator collaborates to produce solutions in a highly abstracted and software defined runtime environment (opposed to racks of baremetal and special snowflake glue scripts).
 - **"Cookbook"** in this context means suggested solutions based on accumulated real-world experience of the author(s).  We don't pretend this is your best option, but simply approaches that we have found valuable (and confirmed to work).
-- **"Startup"** is used generically to be representative of small team operational concerns.
+- **"Bootstrap"** is used generically to be representative of small team operational concerns, like an early startup.
 - **"Enterprise"** is used generically to be representative of large team operational concerns.
 - **($)** Will be used to indicate care must be exercised to avoid undesirable financial impact.
 - **(!)** Will be used to indicate a important point.
@@ -20,7 +20,7 @@
 
 ## Structure
 - Segment by need:
-    - [[Startup Hero Cookbook|Startup Hero Cookbook]]
+    - [[Bootstrap Hero Cookbook|Bootstrap Hero Cookbook]]
     - [[Enterprise Hero Cookbook|Enterprise Hero Cookbook]]
     - [[Operator Best Practices|Operator Best Practices]]
 - Functionality themes
@@ -52,7 +52,7 @@
         - Automation is key to maintaining team responsiveness to internal customers (feature and defect).
         - Executes "smoothly" :)
 1. This cookbook is oriented to the team producing the State Management product.  Please follow the link of interest:
-    - [[Small Team Operations "Startup Hero"|Startup Hero Cookbook]]
+    - [[Small Team Operations "Bootstrap Hero"|Bootstrap Hero Cookbook]]
         - Small team problems
         - Single "App"
         - Small Customer Base
