@@ -33,6 +33,6 @@
 - Cloudwatch
 - Slack
 - UptimeRobot
-### [[BH-Chapter6 "The More Things Change.."|BH Chapter6]]
 - OpenVPN
-- WIP
+### [[BH-Chapter6 "Testing, 123"|BH Chapter6]]
+- Selenium
