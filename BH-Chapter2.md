@@ -31,8 +31,13 @@
     - Instance type: Currently t2.micro is free tier eligible.
     - We have the minimal inputs, let's give it a shot.  Here is an example:
         - `aws ec2 run-instances --image-id ami-a9222cbf --count 1 --instance-type t2.micro --key-name MyKeyPair --security-group-ids sg-.. --subnet-id subnet-..`
-        - Validation: 
-        
+        - Grab the instance-id, looks like i-0c32e29777ad892d4
+    - Validation, We'll perform two simple validations of our VPC.
+        - Visit webpage hosted from our EC2 instance
+            - `aws ec2 describe-instances --filters "Name=instance-id, Values=i-.." --query "Reservations[*].Instances[0].PublicDnsName"`
+            - Hit that DNS name with a web browser.  You should get back a Wordpress landing page.
+        - SSH into the EC2 instance
+            - j
 
 ### Review (5m)
 - We now have a functional, basic virtual private cloud, congratulations!
