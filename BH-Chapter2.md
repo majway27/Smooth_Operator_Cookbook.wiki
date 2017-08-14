@@ -34,10 +34,12 @@
         - Grab the instance-id, looks like i-0c32e29777ad892d4
     - Validation, We'll perform two simple validations of our VPC.
         - Visit webpage hosted from our EC2 instance
-            - `aws ec2 describe-instances --filters "Name=instance-id, Values=i-.." --query "Reservations[*].Instances[0].PublicDnsName"`
-            - Hit that DNS name with a web browser.  You should get back a Wordpress landing page.
-        - SSH into the EC2 instance
-            - j
+            - `aws ec2 describe-instances --filters "Name=instance-id, Values=i-.." --query "Reservations[*].Instances[0].PublicDnsName"`  Example result:
+              > [ "ec2-34-226-245-87.compute-1.amazonaws.com" ]
+            - Hit that DNS name with a web browser.  You should get back a Wordpress landing page "user's Blog!..".
+        - SSH into the EC2 instance (using public DNS above), example below:
+            - `ssh -i ~/.ssh/MyKeyPair.pem ec2-34-226-245-87.compute-1.amazonaws.com`, accept key _yes_
+            - SSH client should connect and give you a terminal session with "Welcome to the Bitnami WordPress.." MOTD.
 
 ### Review (5m)
 - We now have a functional, basic virtual private cloud, congratulations!
