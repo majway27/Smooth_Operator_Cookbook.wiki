@@ -6,10 +6,11 @@
 - ($) 
 - (!) 
 ## Oh Danny Boy, The Pipes, The Pipes Are Calling
-### Check it out (15m)
-1. We get some default software defined networking stuff with our new account, let's take a look.
-    - `aws ec2 describe-vpcs` 
-       > {"Vpcs": [{"VpcId": "vpc-...
+### Intro (15m)
+1. At a very high level, our approach to solving for CI is going to look like this:
+    1. (CodeCommit) A repo checkin occurs, updated assets are now ready for release.
+    1. (CodePipeline) CodePipeline acts on the CodeCommit checkin event, it "grabs" the new assets and triggers CodeDeploy to deploy the assets on a node.
+    1. (CodeDeploy) CodeDeploy runs through a preconfigured installation process to release and run the updated assets.
        
 ### Elastic Compute Cloud (EC2) (20m)
 1. Ultimately, our goal is to stand up a runtime platform.  At a minimum that means a vpc and a compute resource.  We will create an EC2 instance.
