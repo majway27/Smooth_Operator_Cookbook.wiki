@@ -1,1 +1,24 @@
-test
+# Chapter 3
+## Preface & Notes
+- Today we'll focus on creating the "concrete floor" of our platform.
+- ($) 
+- (!) 
+## That new VPC smell
+### Check it out (15m)
+1. We get some default software defined networking stuff with our new account, let's take a look.
+    - `aws ec2 describe-vpcs` 
+       > {"Vpcs": [{"VpcId": "vpc-...
+       
+### Elastic Compute Cloud (EC2) (20m)
+1. Ultimately, our goal is to stand up a runtime platform.  At a minimum that means a vpc and a compute resource.  We will create an EC2 instance.
+    - We'll need an AMI for our EC2 instance.  For testing purposes, let's use a generic Wordpress with onboard db.  At the time of this writing ami-a9222cbf was a us-east-1 AMI ID for [WordPress AMI](https://aws.amazon.com/marketplace/fulfillment?productId=7d426cb7-9522-4dd7-a56b-55dd8cc1c8d0&launch=manualLaunch).
+    
+### Wrap it up (10m)
+1. Success - let's finish by tearing down the EC2 instance, since it is the only part of our work that will incur cost.  You'll need the instance-id from above again:
+    - `aws ec2 terminate-instances --instance-ids "i-0c32e29777ad892d4"`
+      > { "TerminatingInstances": [ { "InstanceId": "i-0c32e29777ad892d4", .. **"Name": "shutting-down"**
+   
+### Review (5m)
+- We now have a functional, basic virtual private cloud, congratulations!
+
+### [[Continue to Chapter 4|BH Chapter4]]
