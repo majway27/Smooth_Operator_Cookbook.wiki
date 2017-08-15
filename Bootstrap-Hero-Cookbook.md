@@ -2,7 +2,7 @@
 - In the beginning you had a friend with "The Killer App&trade;" (_TKA_), and it was good.  Its glory is trapped in a offline development laptop (problem).  Luckily you can help.
 
 ## Solution Functional Spec
-- A runtime platform is needed to host _TKA_ that utilizes [[functionality themes|Functionality-Themes]].  Hands-off, Lights-out to the greatest extent.
+- A runtime platform is needed to host _TKA_ that utilizes [[functionality themes|Functionality-Themes]].  Hands-off, lights-out, self-healing to the greatest extent.
 - The integration test pass condition is being able to access the app from the public internet.  
 - Emphasis is on the "expedient" attribute of smooth since you are doing this in your spare time.
 
