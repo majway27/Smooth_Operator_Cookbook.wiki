@@ -1,8 +1,8 @@
 # Chapter 3
 ## Preface & Notes
 - Here we build out the start of our CI (continuous integration) mechanism, which is a pretty big deal.
-- (Spec) Strategically, this fits into our [[Functional Spec item|Bootstrap-Hero-Cookbook#Solution Functional Spec]] as supporting "Hands-off, lights-out, self-healing", and primarily the [[functionality theme of Runtime - CI|Functionality-Themes#runtime]].
-- (Debt)
+- **(Spec)** Strategically, this fits into our [[Functional Spec item|Bootstrap-Hero-Cookbook#Solution Functional Spec]] as supporting "Hands-off, lights-out, self-healing", and primarily the [[functionality theme of Runtime - CI|Functionality-Themes#runtime]].
+- **(Debt)** test
 - ($) 
 - (!) 
 ## Oh Danny Boy, The Pipes, The Pipes Are Calling
