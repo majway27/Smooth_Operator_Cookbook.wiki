@@ -18,8 +18,6 @@
 ### [[BH-Chapter2 "That New VPC Smell"|BH Chapter2]]
 - VPC
 - EC2
-- Domain/DNS
-- Route53
 ### [[BH-Chapter3 "Oh Danny Boy, The Pipes, The Pipes Are Calling"|BH Chapter3]]
 - CodeCommit
 - CodePipeline
@@ -28,6 +26,8 @@
 - ELB
 - Autoscale
 - Certificate Manager
+- Domain/DNS
+- Route53
 ### [[BH-Chapter5 "Eye In The Sky"|BH Chapter5]]
 - PaperTrail
 - Cloudwatch
