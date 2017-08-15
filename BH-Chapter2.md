@@ -56,3 +56,5 @@
     - EC2 hosts, AMIs, access keys, and instance size.
     - Intermediate AWS CLI usage, including filtering and querying responses (results).
     - Financial aspects of VPCs and EC2 hosts.
+
+### [[Continue to Chapter 3|BH Chapter3]]
