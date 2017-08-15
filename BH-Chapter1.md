@@ -1,7 +1,7 @@
 # Chapter 1
 ## Preface & Notes
 - I'm so pumped to see you here.  With analysis and design complete, the journey of a thousand steps starts with account creation and user setup.
-- Strategically, this fits into our [[Functional Spec item|Bootstrap-Hero-Cookbook#Solution Functional Spec]] as supporting "a runtime platform", and primarily the [[functionality theme of Runtime - Platforms|Functionality-Themes#runtime]]. 
+- (Spec) Strategically, this fits into our [[Functional Spec item|Bootstrap-Hero-Cookbook#Solution Functional Spec]] as supporting "a runtime platform", and primarily the [[functionality theme of Runtime - Platforms|Functionality-Themes#runtime]]. 
 - (Debt) We are going to shoot right past several best practices (password complexity policy, cloudwatch billing alarm, etc).  As time permits we will circle back and detail.
 - ($) c9 offers a free tier, that allows one private workspace.  This works well for our purposes.
 - ($) AWS offers a [free tier](https://aws.amazon.com/free) for many of it's services.  There are a couple ways to Shoot Yourself in the Foot&trade; (**$**) here.
