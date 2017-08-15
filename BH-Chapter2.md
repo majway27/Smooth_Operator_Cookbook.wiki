@@ -23,6 +23,7 @@
           > "IpPermissions": [ { "UserIdGroupPairs": [ { "GroupId": "sg-..."
         - `aws ec2 revoke-security-group-ingress --group-id sg-... --protocol all --port all --source-group sg-...`
         - `aws ec2 authorize-security-group-ingress --group-id sg-...  --protocol all --port all --cidr 0.0.0.0/0`
+### Elastic Compute Cloud (EC2) (20m)
 1. Ultimately, our goal is to stand up a runtime platform.  At a minimum that means a vpc and a compute resource.  We will create an EC2 instance.
     - We'll need an AMI for our EC2 instance.  For testing purposes, let's use a generic Wordpress with onboard db.  At the time of this writing ami-a9222cbf was a us-east-1 AMI ID for [WordPress AMI](https://aws.amazon.com/marketplace/fulfillment?productId=7d426cb7-9522-4dd7-a56b-55dd8cc1c8d0&launch=manualLaunch).
     - We'll need a keypair for ec2 resources going forward.  
@@ -41,6 +42,7 @@
             - `ssh -i ~/.ssh/MyKeyPair.pem ec2-34-226-245-87.compute-1.amazonaws.com`, accept key _yes_
             - SSH client should connect and give you a terminal session with "Welcome to the Bitnami WordPress.." MOTD.
             - `exit`, Close SSH client.
+### Wrap it up (10m)
 1. Success - let's finish by tearing down the EC2 instance, since it is the only part of our work that will incur cost.  You'll need the instance-id from above again:
     - `aws ec2 terminate-instances --instance-ids "i-0c32e29777ad892d4"`
       > { "TerminatingInstances": [ { "InstanceId": "i-0c32e29777ad892d4", .. **"Name": "shutting-down"**
@@ -49,3 +51,8 @@
     - ($) Terminate vs Stop.  If we stop, we can start again.  We also hang onto cost incurring dependency objects, like the EBS volume for the EC2 instance.  If we terminate, in a short while the instance and its EBS volume will be hard-deleted, no risk of incurring a charge.
 ### Review (5m)
 - We now have a functional, basic virtual private cloud, congratulations!
+- In chapter2, we looked at key service objects, like:
+    - VPC subnets and security groups.
+    - EC2 hosts, AMIs, access keys, and instance size.
+    - Intermediate AWS CLI usage, including filtering and querying responses (results).
+    - Financial aspects of VPCs and EC2 hosts.
