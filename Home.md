@@ -6,6 +6,7 @@
 - **"Cookbook"** in this context means suggested solutions based on accumulated real-world experience of the author(s).  We don't pretend this is your best option, but simply approaches that we have found valuable (and confirmed to work).
 - **"Bootstrap"** is used generically to be representative of small team operational concerns, like an early startup.
 - **"Enterprise"** is used generically to be representative of large team operational concerns.
+- **(EN)** Editors Note, topical commentary that is promised to inspire or annoy readers at a minimum.
 - **(Spec)** is used to identify where our guiding functional spec is being addressed.
 - **(Debt)** is used to identify where we are making a trade-off or deferring work in response to resource scarcity or tactical decisions.
 - **($)** Will be used to indicate care must be exercised to avoid undesirable financial impact.
