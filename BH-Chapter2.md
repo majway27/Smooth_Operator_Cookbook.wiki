@@ -1,6 +1,6 @@
 # Chapter 2
 ## Preface & Notes
-- Today we'll focus on creating the "concrete floor" of our platform.
+- **(EN)** Today we'll focus on creating the "concrete floor" of our platform.
 - **(Spec)** Strategically, this fits into our [[Functional Spec item|Bootstrap-Hero-Cookbook#Solution Functional Spec]] as supporting "a runtime platform", and primarily the [[functionality theme of Runtime - Platforms|Functionality-Themes#runtime]].
 - **(Debt)** As time permits I'll swing back around and looks at Route Tables, IGWs, etc.
 - ($) A VPC is free (includes child objects like subnets, etc).
