@@ -2,7 +2,7 @@
 ## Preface & Notes
 - Today we'll focus on creating the "concrete floor" of our platform.
 - Strategically, this fits into our [[Functional Spec item|Bootstrap-Hero-Cookbook#Solution Functional Spec]] as supporting "a runtime platform", and primarily the [[functionality theme of Runtime - Platforms|Functionality-Themes#runtime]].
-- As time permits I'll swing back around and looks at Route Tables, IGWs, etc.
+- (Debt) As time permits I'll swing back around and looks at Route Tables, IGWs, etc.
 - ($) A VPC is free (includes child objects like subnets, etc).
 - ($) EC2 has a free tier, at time of writing 750 hours a month of t2.micro linux.  Some flexibility here, you could run 1 a month, or two, each for half a month, etc.  The instance type and hours are the things to watch.
 - ($) As you play with EC2 instances, keep in mind that you automatically get charged for the full hour on startup, even if you terminate it before the first hour of runtime completes.
