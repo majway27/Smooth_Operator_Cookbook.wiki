@@ -1,9 +1,10 @@
 # Chapter 3
 ## Preface & Notes
-- Today we'll focus on creating the "concrete floor" of our platform.
+- Here we build out the start of our CI (continuous integration) mechanism, which is a pretty big deal.
+- Strategically, this fits into our [[Functional Spec item|Bootstrap-Hero-Cookbook#Solution Functional Spec]] as supporting "Hands-off, lights-out, self-healing", and primarily the [[functionality theme of Runtime - CI|Functionality-Themes#Runtime]].
 - ($) 
 - (!) 
-## That new VPC smell
+## Oh Danny Boy, The Pipes, The Pipes Are Calling
 ### Check it out (15m)
 1. We get some default software defined networking stuff with our new account, let's take a look.
     - `aws ec2 describe-vpcs` 
